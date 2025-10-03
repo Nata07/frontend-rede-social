@@ -1,0 +1,1 @@
+// Este arquivo foi movido para auth.ts

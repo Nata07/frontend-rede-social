@@ -1,0 +1,113 @@
+
+:root {
+  --primary-50: #f3f1ff;
+  --primary-100: #e9e5ff;
+  --primary-200: #d6ccff;
+  --primary-300: #b8a3ff;
+  --primary-400: #9575ff;
+  --primary-500: #7c3aed;
+  --primary-600: #6d28d9;
+  --primary-700: #5b21b6;
+  --primary-800: #4c1d95;
+  --primary-900: #3c1361;
+
+  --bg-primary: #000000;
+  --bg-secondary: #16181c;
+  --bg-tertiary: #1c1f23;
+  --bg-hover: #1a1d21;
+  --bg-input: #202327;
+
+  --text-primary: #e7e9ea;
+  --text-secondary: #71767b;
+  --text-muted: #565a5f;
+  --text-inverse: #0f1419;
+
+  --border-primary: #2f3336;
+  --border-secondary: #3e4144;
+  --border-focus: var(--primary-500);
+
+  --success: #00ba7c;
+  --success-hover: #00a46c;
+  --success-bg: rgba(0, 186, 124, 0.1);
+
+  --error: #f4212e;
+  --error-hover: #dc1c29;
+  --error-bg: rgba(244, 33, 46, 0.1);
+
+  --warning: #ffad1f;
+  --warning-hover: #e6981b;
+  --warning-bg: rgba(255, 173, 31, 0.1);
+
+  --info: var(--primary-500);
+  --info-hover: var(--primary-600);
+  --info-bg: rgba(124, 58, 237, 0.1);
+
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  --font-family-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family-mono: "Fira Code", "Cascadia Code", Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+  --shadow-glow: 0 0 20px rgba(124, 58, 237, 0.3);
+
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.2s ease;
+  --transition-slow: 0.3s ease;
+
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1280px;
+
+  --header-height: 4rem;
+  --sidebar-width: 16rem;
+  --sidebar-width-collapsed: 4rem;
+
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+  --z-toast: 1080;
+}
